@@ -11,7 +11,9 @@ Entry by [@wantorieta15](https://make.fun/) for the make.fun bounty
 
 `main.py` (pure Python stdlib, no dependencies) writes a single line — the
 funniest excuse for skipping a meeting — to `entry.txt` in
-`MAKEFUN_OUTPUT_DIR` (default `/output`).
+`MAKEFUN_OUTPUT_DIR` (default `/output`). The excuse is assembled from
+ordered fragments by `ExcuseText`, the destination is resolved by
+`OutputTarget`, and `EntryPublisher` writes the file (mode `0644`).
 
 ## Run
 
